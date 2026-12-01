@@ -1,4 +1,4 @@
-package com.blair.networkmodetile;
+package com.android.networkmodetile;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -7,10 +7,10 @@ import android.provider.Settings;
 import android.telephony.SubscriptionManager;
 
 /**
- * Android 15 TileService has no onLongClick(). The documented long-press hook
- * for custom tiles is an activity in the QS_TILE_PREFERENCES category, so this
- * activity immediately forwards to the operator/network settings of the SIM
- * that carries mobile data.
+ * Android 15 TileService has no onLongClick(). CustomTile.getLongClickIntent()
+ * resolves the QS_TILE_PREFERENCES action and launches this activity, which
+ * immediately forwards to the operator/network settings of the SIM that
+ * carries mobile data.
  */
 public class TilePreferencesActivity extends Activity {
 

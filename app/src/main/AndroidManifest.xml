@@ -24,12 +24,15 @@
                 android:value="true" />
         </service>
 
-        <!-- Long-press target for custom QS tiles on Android 15. -->
+        <!-- Long-press target for custom QS tiles on Android 15.
+             CustomTile.getLongClickIntent() resolves this as an ACTION, so the
+             action must be declared; the category is kept for compatibility. -->
         <activity
             android:name=".TilePreferencesActivity"
-            android:exported="true">
+            android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
             <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
                 <category android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
             </intent-filter>
         </activity>

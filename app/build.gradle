@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'com.blair.networkmodetile'
-    compileSdk 35
+    namespace 'com.android.networkmodetile'
+    compileSdk 37
 
     defaultConfig {
-        applicationId 'com.blair.networkmodetile'
-        minSdk 33
+        applicationId 'com.android.networkmodetile'
+        minSdk 35
         targetSdk 35
         versionCode 1
         versionName '1.0'
@@ -16,7 +16,8 @@ android {
 
     buildTypes {
         release {
-            minifyEnabled false
+            minifyEnabled true
+            shrinkResources true
         }
     }
 }

@@ -1,4 +1,4 @@
-package com.blair.networkmodetile;
+package com.android.networkmodetile;
 
 import android.graphics.drawable.Icon;
 import android.service.quicksettings.Tile;
