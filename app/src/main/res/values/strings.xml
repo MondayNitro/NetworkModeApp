@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Network Mode Tile</string>
+    <string name="tile_label">Network mode</string>
+    <string name="tile_5g">5G / LTE</string>
+    <string name="tile_lte">LTE</string>
+    <string name="tile_unavailable">Unavailable</string>
+    <string name="cd_5g">Network mode: 5G and LTE</string>
+    <string name="cd_lte">Network mode: LTE only</string>
+    <string name="cd_unavailable">Network mode unavailable</string>
+</resources>
