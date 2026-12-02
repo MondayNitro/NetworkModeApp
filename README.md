@@ -28,4 +28,4 @@ Place it at `/system/etc/permissions/privapp-permissions-networkmode.xml` and th
 Requires Gradle 8.7+ and JDK 17/21.
 
 ```sh
-gradle assembleDebug
+gradle assembleRelease
