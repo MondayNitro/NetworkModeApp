@@ -1,7 +1,8 @@
 # NetworkModeApp
 
 A Quick Settings tile that toggles the preferred network mode between
-**5G / LTE** and **LTE only**.
+**5G / LTE** and **LTE only**. The entire repository has been generated
+using Hy4 flash, and reviewed using DeepSeek V4.1 Flash.
 
 It must be installed as a privileged system app, because the telephony APIs it
 uses (`setAllowedNetworkTypesForReason` / `getAllowedNetworkTypesForReason`)
